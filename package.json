@@ -1,0 +1,17 @@
+{
+  "name": "pdf-question-answering-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TF-IDF chunk retrieval and extractive question answering for PDF and text documents.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/pdf-question-answering-system.git"
+  }
+}

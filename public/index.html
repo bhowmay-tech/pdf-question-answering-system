@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>PDF Question Answering System — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 01 · Document AI</div>
+        <h1>PDF Question Answering System</h1>
+        <p class="subtitle">TF-IDF chunk retrieval and extractive question answering with source citations.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card">
+            <h2>1 · Document Source</h2>
+            <label>Paste PDF / Text Content</label>
+            <textarea id="doc"></textarea>
+            <label>Ask a Question</label>
+            <input id="question" value="How does the retrieval engine rank passages?" />
+            <div class="row">
+              <button id="askBtn">Find Answer</button>
+              <button class="ghost" id="sampleBtn">Load Sample</button>
+            </div>
+            <div id="err" class="err"></div>
+          </section>
+          <section class="card">
+            <h2>2 · Answer & Citations</h2>
+            <div class="grid-3" style="margin-bottom:12px">
+              <div class="kpi"><div class="val" id="conf">—</div><div class="lbl">Confidence</div></div>
+              <div class="kpi"><div class="val" id="chunks">—</div><div class="lbl">Chunks</div></div>
+              <div class="kpi"><div class="val" id="citesCount">—</div><div class="lbl">Citations</div></div>
+            </div>
+            <div class="item"><strong>Answer:</strong> <span id="answer">Submit a question to retrieve grounded passages.</span></div>
+            <div id="citations"></div>
+          </section>
+        </div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · pdf-question-answering-system</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

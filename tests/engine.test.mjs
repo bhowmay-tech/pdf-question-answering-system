@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { answerQuestion, chunkDocument, SAMPLE_DOC } from '../src/engine.mjs';
+test('chunks document with overlap', () => { assert.ok(chunkDocument(SAMPLE_DOC, 20, 5).length >= 3); });
+test('answers question accurately from source', () => { const res = answerQuestion(SAMPLE_DOC, 'What does Derma Safe evaluate?'); assert.match(res.answer, /Derma Safe/i); assert.ok(res.confidence > 20); });
